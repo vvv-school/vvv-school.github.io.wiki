@@ -25,7 +25,7 @@
     - Is the **code architecture** well designed in terms of **components**, **operations**, **synchronism**?
     - To which **extent** are the requirements accomplished?
 3. Once the student has positively addressed all the points 👍🎉, **merge the PR** only if `master` is the _base branch_, otherwise just **close the PR** 👈
-4. To avoid overcrowding the organization, arrange to [transfer the **ownership**](https://help.github.com/articles/transferring-a-repository-owned-by-your-organization) of the repository to the student GitHub account 💰
+4. To avoid overcrowding the organization, arrange to [transfer the **ownership**](https://help.github.com/articles/transferring-a-repository-owned-by-your-organization) of the repository to the student GitHub account 💰. This is an _optional step_ if you jump straight to step 5.
 5. Finally, applying step 4 does not guarantee that the student can retain the repository forever, since deleting the assignment from the GitHub Education dashboard will cause that all the participant repositories will be deleted too 😲. To prevent this, ask the student to **clone the repository** (be careful, **don't fork**).
 
 Sometimes, it might be beneficial to commit code to student's repository. To this end, follow these steps:
